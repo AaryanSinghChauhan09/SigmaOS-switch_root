@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-switch_root"
+version = "0.1.0"
+description = "Switch to another filesystem as the root of the mount tree and start init (util-linux switch_root port)"
+kind = "cli-tool"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-switch_root"
+
+[contract]
+provides = ["switch_root"]
+depends_on = []
+
+[maturity]
+status = "implemented"

@@ -1,4 +1,4 @@
-# STATUS — switch_root
+# STATUS — SigmaOS-switch_root
 
 SigmaOS component: switch_root — switch to new root directory and start init (util-linux port)
 

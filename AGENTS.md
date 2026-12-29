@@ -1,4 +1,4 @@
-# AGENTS.md — switch_root
+# AGENTS.md — SigmaOS-switch_root
 
 ## Build & Test
 

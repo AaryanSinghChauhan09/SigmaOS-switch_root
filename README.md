@@ -1,4 +1,4 @@
-# switch_root
+# SigmaOS-switch_root
 
 > SigmaOS component: switch_root
 

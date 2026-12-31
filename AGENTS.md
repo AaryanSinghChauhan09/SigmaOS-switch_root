@@ -21,3 +21,8 @@ cargo fmt --check
 ## Component notes
 
 - SigmaOS component: switch_root — switch to new root directory and start init (util-linux port)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-switch_root-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
+- Also load `.agents/skills/sigmaos-debian-mint-parity/SKILL.md`, `.agents/skills/sigmaos-testing-and-verification/SKILL.md`, and `.agents/skills/sigmaos-docs-wiki-and-security/SKILL.md`.

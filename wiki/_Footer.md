@@ -1,0 +1,1 @@
+**SigmaOS-switch_root** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-switch_root) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-switch_root/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

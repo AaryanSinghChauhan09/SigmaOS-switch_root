@@ -1,6 +1,7 @@
 ## SigmaOS-switch_root
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-switch_root — Development Plan
 - [switch_root_Wiki](switch_root_Wiki.md) — SigmaOS-switch_root Component Wiki
 
 ## Fleet

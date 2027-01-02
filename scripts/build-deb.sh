@@ -66,7 +66,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-switch-root"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_switch_root" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-switch-root" \
         "${STAGE}/usr/bin/sigmaos-switch-root"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-switch-root/copyright"
